@@ -1,0 +1,11 @@
+[
+    {
+        "Name": "webrtc",
+        "License": "BSD-3-Clause",
+        "License File": "LICENSE",
+        "Version Number": "8f3537ef5b85b4c7dabed2676d4b72214c69c494",
+        "Owner": "huamengzheng@huawei.com",
+        "Upstream URL": "https://webrtc.googlesource.com/src.git@8f3537ef5b85b4c7dabed2676d4b72214c69c494",
+        "Description": "第三方软件webrtc，谷歌开源的音视频通信技术"
+    }
+]
